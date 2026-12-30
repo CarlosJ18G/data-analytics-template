@@ -1,0 +1,25 @@
+# Datos (nunca subir datos crudos o pesados a Git)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# Logs y reportes generados
+logs/*
+!logs/.gitkeep
+
+# Entornos virtuales y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Variables de entorno y credenciales
+.env
+*.pem
+
+# IDE y sistema operativo
+.vscode/
+.DS_Store
+Thumbs.db

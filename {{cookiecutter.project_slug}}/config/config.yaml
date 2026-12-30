@@ -1,0 +1,14 @@
+project:
+  name: "{{ cookiecutter.project_slug }}"
+  version: "0.1.0"
+
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+  figures: "reports/figures"
+  quality_reports: "reports/quality_reports"
+  logs: "logs"
+
+pipeline:
+  random_state: 42

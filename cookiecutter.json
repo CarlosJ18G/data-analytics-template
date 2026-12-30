@@ -1,0 +1,7 @@
+{
+    "project_name": "Nuevo Proyecto de Analisis",
+    "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('_', '-') }}",
+    "description": "Pipeline ETL y analisis de datos con arquitectura modular.",
+    "author_name": "Carlos Andrés Jiménez Gómez",
+    "python_version": "3.11"
+}
